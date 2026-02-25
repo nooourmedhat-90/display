@@ -1,0 +1,21 @@
+/* block  --- بتخلي العناصر تاخد السطر كله  ينفع اتحكم في المساحه بتاعته 
+/* inline -- بتخليني اخد علي قد الكلمه بتاعتي + مش بتخليني اعرف احدد السايز بتاعي 
+/* inline-block --بتخليهم جنب نبعض بتحكم  في السايز  */
+
+
+
+p{
+    display:inline;
+ 
+    background-color: brown;
+}
+a{
+    display:block;
+    width:50%;
+    background-color: blanchedalmond;
+}
+
+li{
+    display:inline;
+    width:100px;
+}
